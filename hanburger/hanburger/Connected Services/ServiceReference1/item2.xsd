@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Model" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Model" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="TblSauces">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="SauceCode" type="xs:int" />
+          <xs:element minOccurs="0" name="SauceCompanyName" nillable="true" type="tns:TblCompanies" />
+          <xs:element minOccurs="0" name="SauceName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SausePicture" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblSauces" nillable="true" type="tns:TblSauces" />
+  <xs:complexType name="BaseEntity">
+    <xs:sequence />
+  </xs:complexType>
+  <xs:element name="BaseEntity" nillable="true" type="tns:BaseEntity" />
+  <xs:complexType name="TblCompanies">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CompanyAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyCode" type="xs:int" />
+          <xs:element minOccurs="0" name="CompanyLogo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyMail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyPhone" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblCompanies" nillable="true" type="tns:TblCompanies" />
+  <xs:complexType name="ArrayOfTblOrderDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblOrderDetails" nillable="true" type="tns:TblOrderDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblOrderDetails" nillable="true" type="tns:ArrayOfTblOrderDetails" />
+  <xs:complexType name="TblOrderDetails">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BreadCode" nillable="true" type="tns:TblBreads" />
+          <xs:element minOccurs="0" name="HamburgerCode" nillable="true" type="tns:TblHamburger" />
+          <xs:element minOccurs="0" name="OrderDetailCode" type="xs:int" />
+          <xs:element minOccurs="0" name="OrderNumber" nillable="true" type="tns:TblOrders" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblOrderDetails" nillable="true" type="tns:TblOrderDetails" />
+  <xs:complexType name="TblBreads">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BreadCode" type="xs:int" />
+          <xs:element minOccurs="0" name="BreadCompanyCode" nillable="true" type="tns:TblCompanies" />
+          <xs:element minOccurs="0" name="BreadCompanyPhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BreadName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BreadPicture" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblBreads" nillable="true" type="tns:TblBreads" />
+  <xs:complexType name="TblHamburger">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="HamburgerCode" type="xs:int" />
+          <xs:element minOccurs="0" name="HamburgerCompanyCode" nillable="true" type="tns:TblCompanies" />
+          <xs:element minOccurs="0" name="HamburgerCompanyPhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HamburgerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HamburgerPicture" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblHamburger" nillable="true" type="tns:TblHamburger" />
+  <xs:complexType name="TblOrders">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Cashier" nillable="true" type="tns:TblCustomers" />
+          <xs:element minOccurs="0" name="OrderDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="OrderHour" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="OrderMumber" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblOrders" nillable="true" type="tns:TblOrders" />
+  <xs:complexType name="TblCustomers">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="City" nillable="true" type="tns:TblCities" />
+          <xs:element minOccurs="0" name="CustomerId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Phone" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblCustomers" nillable="true" type="tns:TblCustomers" />
+  <xs:complexType name="TblCities">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CityCode" type="xs:int" />
+          <xs:element minOccurs="0" name="CityName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblCities" nillable="true" type="tns:TblCities" />
+  <xs:complexType name="ArrayOfTblVegetables">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblVegetables" nillable="true" type="tns:TblVegetables" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblVegetables" nillable="true" type="tns:ArrayOfTblVegetables" />
+  <xs:complexType name="TblVegetables">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CompanyVegetablesCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="VegetablesCode" type="xs:int" />
+          <xs:element minOccurs="0" name="VegetablesCompanyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="VegetablesCompanyPhone" nillable="true" type="tns:TblCompanies" />
+          <xs:element minOccurs="0" name="VegetablesName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="VegetablesPicture" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblVegetables" nillable="true" type="tns:TblVegetables" />
+  <xs:complexType name="ArrayOfTblWorkers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblWorkers" nillable="true" type="tns:TblWorkers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblWorkers" nillable="true" type="tns:ArrayOfTblWorkers" />
+  <xs:complexType name="TblWorkers">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="WorkerAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkerAge" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="WorkerFirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkerId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkerLastName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblWorkers" nillable="true" type="tns:TblWorkers" />
+  <xs:complexType name="ArrayOfTblOrders">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblOrders" nillable="true" type="tns:TblOrders" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblOrders" nillable="true" type="tns:ArrayOfTblOrders" />
+  <xs:complexType name="TblManegers">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CodeBranch" nillable="true" type="tns:TblBranches" />
+          <xs:element minOccurs="0" name="ManegerCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ManegerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhoneManeger" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblManegers" nillable="true" type="tns:TblManegers" />
+  <xs:complexType name="TblBranches">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BranchAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BranchCity" nillable="true" type="tns:TblCities" />
+          <xs:element minOccurs="0" name="BranchManager" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BranchNumber" type="xs:int" />
+          <xs:element minOccurs="0" name="BranchPhone" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblBranches" nillable="true" type="tns:TblBranches" />
+  <xs:complexType name="ArrayOfTblBranches">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblBranches" nillable="true" type="tns:TblBranches" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblBranches" nillable="true" type="tns:ArrayOfTblBranches" />
+  <xs:complexType name="ArrayOfTblCities">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblCities" nillable="true" type="tns:TblCities" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblCities" nillable="true" type="tns:ArrayOfTblCities" />
+  <xs:complexType name="ArrayOfTblBreads">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblBreads" nillable="true" type="tns:TblBreads" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblBreads" nillable="true" type="tns:ArrayOfTblBreads" />
+  <xs:complexType name="ArrayOfTblCompanies">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblCompanies" nillable="true" type="tns:TblCompanies" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblCompanies" nillable="true" type="tns:ArrayOfTblCompanies" />
+  <xs:complexType name="ArrayOfTblCustomers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblCustomers" nillable="true" type="tns:TblCustomers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblCustomers" nillable="true" type="tns:ArrayOfTblCustomers" />
+  <xs:complexType name="ArrayOfTblDeliveriescs">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblDeliveriescs" nillable="true" type="tns:TblDeliveriescs" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblDeliveriescs" nillable="true" type="tns:ArrayOfTblDeliveriescs" />
+  <xs:complexType name="TblDeliveriescs">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="DeliveryAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeliveryNumber" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblDeliveriescs" nillable="true" type="tns:TblDeliveriescs" />
+  <xs:complexType name="ArrayOfTblDetailOrderExtras">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblDetailOrderExtras" nillable="true" type="tns:TblDetailOrderExtras" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblDetailOrderExtras" nillable="true" type="tns:ArrayOfTblDetailOrderExtras" />
+  <xs:complexType name="TblDetailOrderExtras">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ExtraCode" nillable="true" type="tns:TblExtras" />
+          <xs:element minOccurs="0" name="OrderDetailCode" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblDetailOrderExtras" nillable="true" type="tns:TblDetailOrderExtras" />
+  <xs:complexType name="TblExtras">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ExtraCode" type="xs:int" />
+          <xs:element minOccurs="0" name="ExtraName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ExtraPicture" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ExtraPrice" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ExtraSize" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblExtras" nillable="true" type="tns:TblExtras" />
+  <xs:complexType name="ArrayOfTblDetailOrderVegetable">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblDetailOrderVegetable" nillable="true" type="tns:TblDetailOrderVegetable" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblDetailOrderVegetable" nillable="true" type="tns:ArrayOfTblDetailOrderVegetable" />
+  <xs:complexType name="TblDetailOrderVegetable">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="OrderDetailCode" type="xs:int" />
+          <xs:element minOccurs="0" name="VegetableCode" nillable="true" type="tns:TblVegetables" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblDetailOrderVegetable" nillable="true" type="tns:TblDetailOrderVegetable" />
+  <xs:complexType name="ArrayOfTblDetalOrderSauces">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblDetalOrderSauces" nillable="true" type="tns:TblDetalOrderSauces" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblDetalOrderSauces" nillable="true" type="tns:ArrayOfTblDetalOrderSauces" />
+  <xs:complexType name="TblDetalOrderSauces">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="OrderDetailCode" type="xs:int" />
+          <xs:element minOccurs="0" name="SaucesCode" nillable="true" type="tns:TblSauces" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblDetalOrderSauces" nillable="true" type="tns:TblDetalOrderSauces" />
+  <xs:complexType name="ArrayOfTblExtras">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblExtras" nillable="true" type="tns:TblExtras" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblExtras" nillable="true" type="tns:ArrayOfTblExtras" />
+  <xs:complexType name="ArrayOfTblHamburger">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblHamburger" nillable="true" type="tns:TblHamburger" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblHamburger" nillable="true" type="tns:ArrayOfTblHamburger" />
+  <xs:complexType name="ArrayOfTblManegers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblManegers" nillable="true" type="tns:TblManegers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblManegers" nillable="true" type="tns:ArrayOfTblManegers" />
+  <xs:complexType name="ArrayOfTblMessengers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblMessengers" nillable="true" type="tns:TblMessengers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblMessengers" nillable="true" type="tns:ArrayOfTblMessengers" />
+  <xs:complexType name="TblMessengers">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="DateStartingdoMessenger" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="MessengerAddressMessenger" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MessengerAge" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="MessengerFirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MessengerId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MessengerLastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MessengerPhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MessengerPicture" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkerCode" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TblMessengers" nillable="true" type="tns:TblMessengers" />
+  <xs:complexType name="ArrayOfTblSauces">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TblSauces" nillable="true" type="tns:TblSauces" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTblSauces" nillable="true" type="tns:ArrayOfTblSauces" />
+</xs:schema>

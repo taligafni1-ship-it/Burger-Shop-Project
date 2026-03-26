@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="6a8db1c9-37c4-4024-b776-ea93afed5ee3" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:8733/Design_Time_Addresses/Wcf/Service/" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service.wsdl" MetadataType="Wsdl" ID="76063288-e0f4-47ac-9d13-f583e1c2f959" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?wsdl" />
+    <MetadataFile FileName="item1.xsd" MetadataType="Schema" ID="6c800c1b-e46c-4c06-8552-e8819a25875d" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd1" />
+    <MetadataFile FileName="item.xsd" MetadataType="Schema" ID="eb20a5df-a9c5-41ba-817c-24a261b87283" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd0" />
+    <MetadataFile FileName="item.disco" MetadataType="Disco" ID="8eaf89f6-3b64-4fdd-937b-ac014bb0fbd0" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?disco" />
+    <MetadataFile FileName="item2.xsd" MetadataType="Schema" ID="481974f1-e7eb-434e-888c-64a78bee2147" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

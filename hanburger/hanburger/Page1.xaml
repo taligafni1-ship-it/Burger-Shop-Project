@@ -1,0 +1,28 @@
+﻿<Page x:Class="hanburger.Page1"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:hanburger"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Page1">
+
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="הוספת סניף" FontSize="20" HorizontalAlignment="Center" Foreground="Red"/>
+
+            <TextBlock x:Name="txt3333333" Text="הכנס שם מנהל סניף" FontSize="10" VerticalAlignment="Center"  HorizontalAlignment="Center"  Foreground="White"/>
+        <TextBox x:Name="txt44444444444" VerticalAlignment="Center" Height="17" Margin="78,0,71.8,0"/>
+            <TextBlock x:Name="txt555555" Text="הכנס עיר  " FontSize="10" VerticalAlignment="Center" Margin="81,0,71.8,0" Height="20"  Foreground="White"/>
+            <ComboBox x:Name="cmbCity" DisplayMemberPath="CityName" VerticalAlignment="Center" Height="20" Margin="78,0,71.8,0"/>
+            <TextBlock x:Name="txt7777" Text="הכנס כתובת" FontSize="10" VerticalAlignment="Center"  HorizontalAlignment="Center"  Foreground="White"/>
+            <TextBox x:Name="txt888888" VerticalAlignment="Center" Height="17" Margin="78,0,71.8,0"/>
+            <TextBlock x:Name="txt9999999" Text="הכנס פלפון" FontSize="10" VerticalAlignment="Center"  HorizontalAlignment="Center" Foreground="White"/>
+            <TextBox x:Name="txt101010" VerticalAlignment="Center" Height="17" Margin="78,0,71.8,0"/>
+            <Button x:Name="btn1" FontSize="10" Content="אישור" Background="Red" HorizontalAlignment="Left" Margin="10,0,0,0" Width="217" Click="btn1_Click" Height="19"/>
+        <TextBlock x:Name="txtMsg" FontSize="10"/>
+            <TextBlock x:Name="gggggg" Text="נוספת בהצלחה"  VerticalAlignment="Center" FontSize="30" Visibility="Collapsed"/>
+        </StackPanel>
+    </Grid>
+</Page>

@@ -1,0 +1,1787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="Service" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Wcf/Service/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService_AddTblSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetSaucesByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSaucesByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetSaucesByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSaucesByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblOrderDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblOrderDetails" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblOrderDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblOrderDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblOrderDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblOrderDetails" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblOrderDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblOrderDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblOrderDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblOrderDetails" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblOrderDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblOrderDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteOrderDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderDetails" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteOrderDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetOrderDetailsByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderDetailsByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetOrderDetailsByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderDetailsByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblVegetables_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblVegetables" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblVegetables_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblVegetablesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblVegetables_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblVegetables" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblVegetables_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblVegetablesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblVegetables_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblVegetables" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblVegetables_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblVegetablesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteVegetabless_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteVegetabless" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteVegetabless_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteVegetablessResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetVegetablesByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVegetablesByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetVegetablesByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVegetablesByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblWorkers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblWorkers" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblWorkers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblWorkersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblWorkers_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblWorkers" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblWorkers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblWorkersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblWorkers_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblWorkers" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblWorkers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblWorkersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteWorkers_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteWorkers" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteWorkers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteWorkersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetWorkersByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWorkersByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetWorkersByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWorkersByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblOrders_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblOrders" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblOrders_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblOrdersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblOrders_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblOrders" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblOrders_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblOrdersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblOrders_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblOrders" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblOrders_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblOrdersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteOrders_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrders" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteOrders_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrdersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetOrdersByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrdersByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetOrdersByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrdersByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginCustomerByCodePass_InputMessage">
+    <wsdl:part name="parameters" element="tns:LoginCustomerByCodePass" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginCustomerByCodePass_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginCustomerByCodePassResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginManegersByCodePass_InputMessage">
+    <wsdl:part name="parameters" element="tns:LoginManegersByCodePass" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginManegersByCodePass_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginManegersByCodePassResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetImage" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_SaveImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImage" />
+  </wsdl:message>
+  <wsdl:message name="IService_SaveImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginManegersByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:LoginManegersByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_LoginManegersByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginManegersByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblBranches_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblBranches" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblBranches_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblBranchesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddBranche_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddBranche" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddBranche_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddBrancheResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateBranche_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateBranche" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateBranche_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateBrancheResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteBranche_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteBranche" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteBranche_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteBrancheResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBrancheByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBrancheByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBrancheByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBrancheByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCities_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCities" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCities_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCitiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCities_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCities" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCities_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCitiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCitiesByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCitiesByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCitiesByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCitiesByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCities_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCities" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCities_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCitiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblCities_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblCities" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblCities_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblCitiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddBreads_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddBreads" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddBreads_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddBreadsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateBreads_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateBreads" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateBreads_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateBreadsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteBreads_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteBreads" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteBreads_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteBreadsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBreadsByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBreadsByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBreadsByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBreadsByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBreads_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBreads" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetBreads_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBreadsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCompanies_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCompanies" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCompanies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCompaniesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddCompanies_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCompanies" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddCompanies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCompaniesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCompanies_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCompanies" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCompanies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCompaniesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCompanies_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCompanies" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCompanies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCompaniesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCompaniesByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCompaniesByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCompaniesByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCompaniesByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCustomersByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomersByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetCustomersByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomersByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDeliveriescs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeliveriescs" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDeliveriescs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeliveriescsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDeliveriescs_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDeliveriescs" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDeliveriescs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDeliveriescsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDeliveriescs_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDeliveriescs" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDeliveriescs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDeliveriescsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDeliveriescs_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDeliveriescs" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDeliveriescs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDeliveriescsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDeliveriescsByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeliveriescsByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDeliveriescsByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeliveriescsByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetailOrderExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailOrderExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetailOrderExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailOrderExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetailOrderExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetailOrderExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetailOrderExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetailOrderExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetailOrderExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetailOrderExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetailOrderExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetailOrderExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderExtrasByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderExtrasByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderExtrasByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderExtrasByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderVegetable_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderVegetable" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderVegetable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderVegetableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetailOrderVegetable_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailOrderVegetable" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetailOrderVegetable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailOrderVegetableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetailOrderVegetable_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetailOrderVegetable" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetailOrderVegetable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetailOrderVegetableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetailOrderVegetable_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetailOrderVegetable" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetailOrderVegetable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetailOrderVegetableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderVegetableByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderVegetableByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetailOrderVegetableByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailOrderVegetableByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetalOrderSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetalOrderSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetDetalOrderSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetalOrderSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetalOrderSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetalOrderSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddDetalOrderSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetalOrderSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetalOrderSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetalOrderSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateDetalOrderSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateDetalOrderSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetalOrderSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetalOrderSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteDetalOrderSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDetalOrderSaucesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_getExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:getExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_getExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteExtras_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteExtras" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteExtras_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteExtrasResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetExtrasByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetExtrasByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetExtrasByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetExtrasByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetHamburger_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHamburger" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetHamburger_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHamburgerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddHamburger_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddHamburger" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddHamburger_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddHamburgerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateHamburger_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateHamburger" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateHamburger_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateHamburgerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteHamburger_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHamburger" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteHamburger_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHamburgerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetHamburgerByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHamburgerByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetHamburgerByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHamburgerByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetManegers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetManegers" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetManegers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetManegersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddManegers_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddManegers" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddManegers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddManegersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateManegers_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateManegers" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateManegers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateManegersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteManegers_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteManegers" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteManegers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteManegersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblMessengers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblMessengers" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetTblMessengers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTblMessengersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblMessengers_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblMessengers" />
+  </wsdl:message>
+  <wsdl:message name="IService_AddTblMessengers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTblMessengersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblMessengers_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblMessengers" />
+  </wsdl:message>
+  <wsdl:message name="IService_UpDateTblMessengers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpDateTblMessengersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteMessengers_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteMessengers" />
+  </wsdl:message>
+  <wsdl:message name="IService_DeleteMessengers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteMessengersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetMessengersByCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMessengersByCode" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetMessengersByCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMessengersByCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetSauces_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSauces" />
+  </wsdl:message>
+  <wsdl:message name="IService_GetSauces_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSaucesResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService">
+    <wsdl:operation name="AddTblSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblSauces" message="tns:IService_AddTblSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblSaucesResponse" message="tns:IService_AddTblSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblSauces" message="tns:IService_UpDateTblSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblSaucesResponse" message="tns:IService_UpDateTblSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteSauces" message="tns:IService_DeleteSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteSaucesResponse" message="tns:IService_DeleteSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSaucesByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetSaucesByCode" message="tns:IService_GetSaucesByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetSaucesByCodeResponse" message="tns:IService_GetSaucesByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblOrderDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblOrderDetails" message="tns:IService_GetTblOrderDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblOrderDetailsResponse" message="tns:IService_GetTblOrderDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblOrderDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblOrderDetails" message="tns:IService_AddTblOrderDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblOrderDetailsResponse" message="tns:IService_AddTblOrderDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblOrderDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblOrderDetails" message="tns:IService_UpDateTblOrderDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblOrderDetailsResponse" message="tns:IService_UpDateTblOrderDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrderDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteOrderDetails" message="tns:IService_DeleteOrderDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteOrderDetailsResponse" message="tns:IService_DeleteOrderDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderDetailsByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetOrderDetailsByCode" message="tns:IService_GetOrderDetailsByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetOrderDetailsByCodeResponse" message="tns:IService_GetOrderDetailsByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblVegetables">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblVegetables" message="tns:IService_GetTblVegetables_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblVegetablesResponse" message="tns:IService_GetTblVegetables_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblVegetables">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblVegetables" message="tns:IService_AddTblVegetables_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblVegetablesResponse" message="tns:IService_AddTblVegetables_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblVegetables">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblVegetables" message="tns:IService_UpDateTblVegetables_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblVegetablesResponse" message="tns:IService_UpDateTblVegetables_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteVegetabless">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteVegetabless" message="tns:IService_DeleteVegetabless_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteVegetablessResponse" message="tns:IService_DeleteVegetabless_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVegetablesByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetVegetablesByCode" message="tns:IService_GetVegetablesByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetVegetablesByCodeResponse" message="tns:IService_GetVegetablesByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblWorkers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblWorkers" message="tns:IService_GetTblWorkers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblWorkersResponse" message="tns:IService_GetTblWorkers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblWorkers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblWorkers" message="tns:IService_AddTblWorkers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblWorkersResponse" message="tns:IService_AddTblWorkers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblWorkers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblWorkers" message="tns:IService_UpDateTblWorkers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblWorkersResponse" message="tns:IService_UpDateTblWorkers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteWorkers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteWorkers" message="tns:IService_DeleteWorkers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteWorkersResponse" message="tns:IService_DeleteWorkers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWorkersByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetWorkersByCode" message="tns:IService_GetWorkersByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetWorkersByCodeResponse" message="tns:IService_GetWorkersByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblOrders">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblOrders" message="tns:IService_GetTblOrders_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblOrdersResponse" message="tns:IService_GetTblOrders_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblOrders">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblOrders" message="tns:IService_AddTblOrders_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblOrdersResponse" message="tns:IService_AddTblOrders_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblOrders">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblOrders" message="tns:IService_UpDateTblOrders_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblOrdersResponse" message="tns:IService_UpDateTblOrders_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrders">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteOrders" message="tns:IService_DeleteOrders_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteOrdersResponse" message="tns:IService_DeleteOrders_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrdersByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetOrdersByCode" message="tns:IService_GetOrdersByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetOrdersByCodeResponse" message="tns:IService_GetOrdersByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LoginCustomerByCodePass">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/LoginCustomerByCodePass" message="tns:IService_LoginCustomerByCodePass_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/LoginCustomerByCodePassResponse" message="tns:IService_LoginCustomerByCodePass_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LoginManegersByCodePass">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/LoginManegersByCodePass" message="tns:IService_LoginManegersByCodePass_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/LoginManegersByCodePassResponse" message="tns:IService_LoginManegersByCodePass_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetImage" message="tns:IService_GetImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetImageResponse" message="tns:IService_GetImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/SaveImage" message="tns:IService_SaveImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/SaveImageResponse" message="tns:IService_SaveImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LoginManegersByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/LoginManegersByCode" message="tns:IService_LoginManegersByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/LoginManegersByCodeResponse" message="tns:IService_LoginManegersByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblBranches">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblBranches" message="tns:IService_GetTblBranches_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblBranchesResponse" message="tns:IService_GetTblBranches_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddBranche">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddBranche" message="tns:IService_AddBranche_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddBrancheResponse" message="tns:IService_AddBranche_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateBranche">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateBranche" message="tns:IService_UpDateBranche_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateBrancheResponse" message="tns:IService_UpDateBranche_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteBranche">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteBranche" message="tns:IService_DeleteBranche_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteBrancheResponse" message="tns:IService_DeleteBranche_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBrancheByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetBrancheByCode" message="tns:IService_GetBrancheByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetBrancheByCodeResponse" message="tns:IService_GetBrancheByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCities">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateCities" message="tns:IService_UpDateCities_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateCitiesResponse" message="tns:IService_UpDateCities_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCities">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteCities" message="tns:IService_DeleteCities_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteCitiesResponse" message="tns:IService_DeleteCities_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCitiesByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCitiesByCode" message="tns:IService_GetCitiesByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCitiesByCodeResponse" message="tns:IService_GetCitiesByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCities">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCities" message="tns:IService_GetCities_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCitiesResponse" message="tns:IService_GetCities_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblCities">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblCities" message="tns:IService_AddTblCities_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblCitiesResponse" message="tns:IService_AddTblCities_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddBreads">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddBreads" message="tns:IService_AddBreads_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddBreadsResponse" message="tns:IService_AddBreads_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateBreads">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateBreads" message="tns:IService_UpDateBreads_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateBreadsResponse" message="tns:IService_UpDateBreads_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteBreads">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteBreads" message="tns:IService_DeleteBreads_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteBreadsResponse" message="tns:IService_DeleteBreads_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBreadsByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetBreadsByCode" message="tns:IService_GetBreadsByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetBreadsByCodeResponse" message="tns:IService_GetBreadsByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBreads">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetBreads" message="tns:IService_GetBreads_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetBreadsResponse" message="tns:IService_GetBreads_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCompanies" message="tns:IService_GetCompanies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCompaniesResponse" message="tns:IService_GetCompanies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCompanies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddCompanies" message="tns:IService_AddCompanies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddCompaniesResponse" message="tns:IService_AddCompanies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCompanies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateCompanies" message="tns:IService_UpDateCompanies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateCompaniesResponse" message="tns:IService_UpDateCompanies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCompanies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteCompanies" message="tns:IService_DeleteCompanies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteCompaniesResponse" message="tns:IService_DeleteCompanies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCompaniesByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCompaniesByCode" message="tns:IService_GetCompaniesByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCompaniesByCodeResponse" message="tns:IService_GetCompaniesByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCustomers" message="tns:IService_GetCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCustomersResponse" message="tns:IService_GetCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddCustomers" message="tns:IService_AddCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddCustomersResponse" message="tns:IService_AddCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateCustomers" message="tns:IService_UpDateCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateCustomersResponse" message="tns:IService_UpDateCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteCustomers" message="tns:IService_DeleteCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteCustomersResponse" message="tns:IService_DeleteCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomersByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetCustomersByCode" message="tns:IService_GetCustomersByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetCustomersByCodeResponse" message="tns:IService_GetCustomersByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDeliveriescs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDeliveriescs" message="tns:IService_GetDeliveriescs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDeliveriescsResponse" message="tns:IService_GetDeliveriescs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDeliveriescs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddDeliveriescs" message="tns:IService_AddDeliveriescs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddDeliveriescsResponse" message="tns:IService_AddDeliveriescs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDeliveriescs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateDeliveriescs" message="tns:IService_UpDateDeliveriescs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateDeliveriescsResponse" message="tns:IService_UpDateDeliveriescs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDeliveriescs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteDeliveriescs" message="tns:IService_DeleteDeliveriescs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteDeliveriescsResponse" message="tns:IService_DeleteDeliveriescs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDeliveriescsByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDeliveriescsByCode" message="tns:IService_GetDeliveriescsByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDeliveriescsByCodeResponse" message="tns:IService_GetDeliveriescsByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDetailOrderExtras" message="tns:IService_GetDetailOrderExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDetailOrderExtrasResponse" message="tns:IService_GetDetailOrderExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailOrderExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddDetailOrderExtras" message="tns:IService_AddDetailOrderExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddDetailOrderExtrasResponse" message="tns:IService_AddDetailOrderExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetailOrderExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateDetailOrderExtras" message="tns:IService_UpDateDetailOrderExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateDetailOrderExtrasResponse" message="tns:IService_UpDateDetailOrderExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetailOrderExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteDetailOrderExtras" message="tns:IService_DeleteDetailOrderExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteDetailOrderExtrasResponse" message="tns:IService_DeleteDetailOrderExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderExtrasByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDetailOrderExtrasByCode" message="tns:IService_GetDetailOrderExtrasByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDetailOrderExtrasByCodeResponse" message="tns:IService_GetDetailOrderExtrasByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderVegetable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDetailOrderVegetable" message="tns:IService_GetDetailOrderVegetable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDetailOrderVegetableResponse" message="tns:IService_GetDetailOrderVegetable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailOrderVegetable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddDetailOrderVegetable" message="tns:IService_AddDetailOrderVegetable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddDetailOrderVegetableResponse" message="tns:IService_AddDetailOrderVegetable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetailOrderVegetable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateDetailOrderVegetable" message="tns:IService_UpDateDetailOrderVegetable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateDetailOrderVegetableResponse" message="tns:IService_UpDateDetailOrderVegetable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetailOrderVegetable">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteDetailOrderVegetable" message="tns:IService_DeleteDetailOrderVegetable_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteDetailOrderVegetableResponse" message="tns:IService_DeleteDetailOrderVegetable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderVegetableByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDetailOrderVegetableByCode" message="tns:IService_GetDetailOrderVegetableByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDetailOrderVegetableByCodeResponse" message="tns:IService_GetDetailOrderVegetableByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetalOrderSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetDetalOrderSauces" message="tns:IService_GetDetalOrderSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetDetalOrderSaucesResponse" message="tns:IService_GetDetalOrderSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetalOrderSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddDetalOrderSauces" message="tns:IService_AddDetalOrderSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddDetalOrderSaucesResponse" message="tns:IService_AddDetalOrderSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetalOrderSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateDetalOrderSauces" message="tns:IService_UpDateDetalOrderSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateDetalOrderSaucesResponse" message="tns:IService_UpDateDetalOrderSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetalOrderSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteDetalOrderSauces" message="tns:IService_DeleteDetalOrderSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteDetalOrderSaucesResponse" message="tns:IService_DeleteDetalOrderSauces_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/getExtras" message="tns:IService_getExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/getExtrasResponse" message="tns:IService_getExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddExtras" message="tns:IService_AddExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddExtrasResponse" message="tns:IService_AddExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateExtras" message="tns:IService_UpDateExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateExtrasResponse" message="tns:IService_UpDateExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteExtras">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteExtras" message="tns:IService_DeleteExtras_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteExtrasResponse" message="tns:IService_DeleteExtras_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetExtrasByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetExtrasByCode" message="tns:IService_GetExtrasByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetExtrasByCodeResponse" message="tns:IService_GetExtrasByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHamburger">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetHamburger" message="tns:IService_GetHamburger_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetHamburgerResponse" message="tns:IService_GetHamburger_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddHamburger">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddHamburger" message="tns:IService_AddHamburger_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddHamburgerResponse" message="tns:IService_AddHamburger_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateHamburger">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateHamburger" message="tns:IService_UpDateHamburger_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateHamburgerResponse" message="tns:IService_UpDateHamburger_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHamburger">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteHamburger" message="tns:IService_DeleteHamburger_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteHamburgerResponse" message="tns:IService_DeleteHamburger_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHamburgerByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetHamburgerByCode" message="tns:IService_GetHamburgerByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetHamburgerByCodeResponse" message="tns:IService_GetHamburgerByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetManegers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetManegers" message="tns:IService_GetManegers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetManegersResponse" message="tns:IService_GetManegers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddManegers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddManegers" message="tns:IService_AddManegers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddManegersResponse" message="tns:IService_AddManegers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateManegers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateManegers" message="tns:IService_UpDateManegers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateManegersResponse" message="tns:IService_UpDateManegers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteManegers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteManegers" message="tns:IService_DeleteManegers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteManegersResponse" message="tns:IService_DeleteManegers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTblMessengers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetTblMessengers" message="tns:IService_GetTblMessengers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetTblMessengersResponse" message="tns:IService_GetTblMessengers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTblMessengers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/AddTblMessengers" message="tns:IService_AddTblMessengers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/AddTblMessengersResponse" message="tns:IService_AddTblMessengers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblMessengers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/UpDateTblMessengers" message="tns:IService_UpDateTblMessengers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/UpDateTblMessengersResponse" message="tns:IService_UpDateTblMessengers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMessengers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/DeleteMessengers" message="tns:IService_DeleteMessengers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/DeleteMessengersResponse" message="tns:IService_DeleteMessengers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMessengersByCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetMessengersByCode" message="tns:IService_GetMessengersByCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetMessengersByCodeResponse" message="tns:IService_GetMessengersByCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSauces">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService/GetSauces" message="tns:IService_GetSauces_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService/GetSaucesResponse" message="tns:IService_GetSauces_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService" type="tns:IService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AddTblSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSaucesByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetSaucesByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblOrderDetails">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblOrderDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblOrderDetails">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblOrderDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblOrderDetails">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblOrderDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrderDetails">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteOrderDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderDetailsByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetOrderDetailsByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblVegetables">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblVegetables" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblVegetables">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblVegetables" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblVegetables">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblVegetables" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteVegetabless">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteVegetabless" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVegetablesByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetVegetablesByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblWorkers">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblWorkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblWorkers">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblWorkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblWorkers">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblWorkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteWorkers">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteWorkers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWorkersByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetWorkersByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblOrders">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblOrders" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblOrders">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblOrders" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblOrders">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblOrders" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrders">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteOrders" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrdersByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetOrdersByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoginCustomerByCodePass">
+      <soap:operation soapAction="http://tempuri.org/IService/LoginCustomerByCodePass" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoginManegersByCodePass">
+      <soap:operation soapAction="http://tempuri.org/IService/LoginManegersByCodePass" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <soap:operation soapAction="http://tempuri.org/IService/GetImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveImage">
+      <soap:operation soapAction="http://tempuri.org/IService/SaveImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoginManegersByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/LoginManegersByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblBranches">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblBranches" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddBranche">
+      <soap:operation soapAction="http://tempuri.org/IService/AddBranche" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateBranche">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateBranche" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteBranche">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteBranche" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBrancheByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetBrancheByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCities">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateCities" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCities">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteCities" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCitiesByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCitiesByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCities">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCities" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblCities">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblCities" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddBreads">
+      <soap:operation soapAction="http://tempuri.org/IService/AddBreads" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateBreads">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateBreads" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteBreads">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteBreads" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBreadsByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetBreadsByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBreads">
+      <soap:operation soapAction="http://tempuri.org/IService/GetBreads" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanies">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCompanies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCompanies">
+      <soap:operation soapAction="http://tempuri.org/IService/AddCompanies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCompanies">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateCompanies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCompanies">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteCompanies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompaniesByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCompaniesByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService/AddCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomersByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetCustomersByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeliveriescs">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDeliveriescs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDeliveriescs">
+      <soap:operation soapAction="http://tempuri.org/IService/AddDeliveriescs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDeliveriescs">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateDeliveriescs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDeliveriescs">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteDeliveriescs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeliveriescsByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDeliveriescsByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDetailOrderExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailOrderExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/AddDetailOrderExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetailOrderExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateDetailOrderExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetailOrderExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteDetailOrderExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderExtrasByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDetailOrderExtrasByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderVegetable">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDetailOrderVegetable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailOrderVegetable">
+      <soap:operation soapAction="http://tempuri.org/IService/AddDetailOrderVegetable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetailOrderVegetable">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateDetailOrderVegetable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetailOrderVegetable">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteDetailOrderVegetable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailOrderVegetableByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDetailOrderVegetableByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetalOrderSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/GetDetalOrderSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetalOrderSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/AddDetalOrderSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateDetalOrderSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateDetalOrderSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDetalOrderSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteDetalOrderSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/getExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/AddExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteExtras">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteExtras" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetExtrasByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetExtrasByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHamburger">
+      <soap:operation soapAction="http://tempuri.org/IService/GetHamburger" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddHamburger">
+      <soap:operation soapAction="http://tempuri.org/IService/AddHamburger" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateHamburger">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateHamburger" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHamburger">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteHamburger" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHamburgerByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetHamburgerByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetManegers">
+      <soap:operation soapAction="http://tempuri.org/IService/GetManegers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddManegers">
+      <soap:operation soapAction="http://tempuri.org/IService/AddManegers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateManegers">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateManegers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteManegers">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteManegers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTblMessengers">
+      <soap:operation soapAction="http://tempuri.org/IService/GetTblMessengers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTblMessengers">
+      <soap:operation soapAction="http://tempuri.org/IService/AddTblMessengers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpDateTblMessengers">
+      <soap:operation soapAction="http://tempuri.org/IService/UpDateTblMessengers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMessengers">
+      <soap:operation soapAction="http://tempuri.org/IService/DeleteMessengers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMessengersByCode">
+      <soap:operation soapAction="http://tempuri.org/IService/GetMessengersByCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSauces">
+      <soap:operation soapAction="http://tempuri.org/IService/GetSauces" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service">
+    <wsdl:port name="BasicHttpBinding_IService" binding="tns:BasicHttpBinding_IService">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/Wcf/Service/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

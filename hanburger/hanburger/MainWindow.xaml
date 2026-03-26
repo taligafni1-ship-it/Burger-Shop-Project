@@ -1,0 +1,61 @@
+﻿<Window x:Class="hanburger.MainWindow"
+          xmlns:HamburgerMenu="clr-namespace:HamburgerMenu;assembly=HamburgerMenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:hanburger"
+        mc:Ignorable="d"
+        
+        Title="MainWindow" Height="450" Width="800" >
+
+    <Grid FlowDirection="RightToLeft" >
+        <Grid.Background >
+            <ImageBrush  Stretch="Fill" ImageSource="/pic/--750x610.jpg"/>
+
+        </Grid.Background>
+
+        <Grid.ColumnDefinitions >
+            <ColumnDefinition  Width="*"/>
+            <ColumnDefinition Width="4*"/>
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <HamburgerMenu:HamburgerMenu  Background="Black" FontFamily ="calibri"  FontSize="12" MenuIconColor="White" SelectionIndicatorColor="White" MenuItemForeground="White" HorizontalAlignment="Left" Grid.Column="0" Grid.ColumnSpan="2">
+
+            <HamburgerMenu:HamburgerMenuItem   Text="Home"  />
+
+
+            <HamburgerMenu:HamburgerMenuItem Text="Hamburger" Selected="HamburgerMenuItem_Selected_4"/>
+            <HamburgerMenu:HamburgerMenuItem Text="manager" Selected="HamburgerMenuItem_Selected_6"/>
+
+            <HamburgerMenu:HamburgerMenuItem Text="Extras" Selected="HamburgerMenuItem_Selected_3"/>
+            <HamburgerMenu:HamburgerMenuItem Text="Branches" Selected="HamburgerMenuItem_Selected_7"/>
+            <HamburgerMenu:HamburgerMenuItem Text="Login" Selected="HamburgerMenuItem_Selected_5"/>
+        </HamburgerMenu:HamburgerMenu >
+       
+        <Frame x:Name="frm1"  Grid.Column="1" />
+       
+
+        <!--<StackPanel>-->
+
+        <!--</StackPanel>-->
+
+        <StackPanel Grid.Column="2" >
+            <TextBlock x:Name="txtham"   HorizontalAlignment="Center" FontSize="30" Width="155" Foreground="#FF6C3434" >
+
+            </TextBlock>
+            <TextBlock x:Name="txt1" Text="סיכום ההזמנה" FontSize="20"  Foreground="White"   />
+            <!--<TextBox Grid.Column="2"  x:Name="txt2" Height="22"  />-->
+            <Button x:Name="btn1" Grid.Column="2" Content="המשך להזמנה"  Background="White" Click="btn1_Click" />
+            <TextBlock x:Name="txt3" Text="זמן הכנה:20 דקות" FontSize="20" Foreground="White" />
+            <Button x:Name="btnShow" Content="הצג את ההזמנה" Click="btnShow_Click" />
+            <Button x:Name="btnShow2" Content="הצג את כתובת הסניף שם הזמנת"  Click="btnShow2_Click"/>
+            <StackPanel x:Name="stk"/>
+        </StackPanel>
+        <!--<Image  Grid.Column="2" HorizontalAlignment="Left" Height="364"  VerticalAlignment="Top" Width="323"/>-->
+        <!--<TextBlock x:Name="txt4"  Grid.Column="2" Text="(B)" Foreground="White" FontSize="70" Grid.Row="2" HorizontalAlignment="Center" Height="84" Margin="108.4,46,8.6,0" VerticalAlignment="Top"/>-->
+
+
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="hanburger.UserControlHamburger"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:hanburger"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="{Binding HamburgerName}" FontSize="20" Foreground="White"/>
+        <Image Source ="{Binding HamburgerPicture}"/>
+        <CheckBox x:Name="rb2" Checked="rb2_Checked" Unchecked="rb2_Unchecked"/>
+        </StackPanel>
+
+    </Grid>
+</UserControl>
